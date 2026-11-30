@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: gheevision-api
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGINS
+        value: "*"

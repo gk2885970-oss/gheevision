@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+backend/models/*.pth
+!backend/models/.gitkeep
+
+# Hybrid dataset source files / local datasets
+data/hybrid/public_chapati/source_files/
+data/hybrid/own_ghee_images/*
+!data/hybrid/own_ghee_images/README.md
+data/hybrid/labels/verified_ghee_labels.csv
+data/prepared_classifier/
+reports/*.json

@@ -1,0 +1,2 @@
+filename,source_dataset,source_url,license,attribution,annotation_filename,verified
+example.jpg,Example dataset,https://example.org/image,CC-BY-4.0,Required attribution,example.txt,false
